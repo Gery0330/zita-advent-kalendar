@@ -23,8 +23,8 @@ const gifts = [
   {"title": "", "message": "", "images": []},
   {"title": "", "message": "", "images": ["fotok/Kep19.jpeg"]},
   {"title": "", "message": "", "images": ["fotok/Kep23.jpeg"]},
-  {"title": "", "message": "", "images": ["fotok/Kep24.jpeg"]},
   {"title": "", "message": "", "images": ["fotok/Kep20.jpeg"]},
+  {"title": "", "message": "", "images": ["fotok/Kep24.jpeg"]},
   {"title": "", "message": "", "images": ["fotok/Kep22.jpeg", "fotok/Kep21.jpeg"]},
   {"title": "", "message": "", "images": ["fotok/Kep28.jpeg", "fotok/Kep29.jpeg"]},
   {"title": "", "message": "", "images": ["fotok/Kep26.jpeg"]}
